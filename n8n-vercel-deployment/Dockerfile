@@ -9,4 +9,4 @@ ENV TZ=Asia/Kolkata
 EXPOSE 80
 
 ENTRYPOINT ["/bin/sh", "-c"]
-CMD ["export N8N_PORT=${PORT:-80}; exec n8n start"]
+CMD ["ulimit -n 65536; export N8N_PORT=${PORT:-80}; exec n8n start"]
