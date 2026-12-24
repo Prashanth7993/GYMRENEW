@@ -8,4 +8,4 @@ ENV TZ=Asia/Kolkata
 
 EXPOSE 80
 
-CMD ["sh", "-c", "export N8N_PORT=${PORT:-80}; exec n8n start"]
+CMD ["start"]
